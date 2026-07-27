@@ -1,0 +1,32 @@
+{
+  "screenshots": [
+    {
+      "name": "01-initial.png",
+      "artifact_url": "http://192.168.65.254:9041/artifacts/01-initial.png",
+      "local_path": "test-results/screenshots/01-initial.png",
+      "size_bytes": 35937,
+      "png_signature": "89504e470d0a1a0a"
+    },
+    {
+      "name": "02-one-order.png",
+      "artifact_url": "http://192.168.65.254:9041/artifacts/02-one-order.png",
+      "local_path": "test-results/screenshots/02-one-order.png",
+      "size_bytes": 36811,
+      "png_signature": "89504e470d0a1a0a"
+    },
+    {
+      "name": "03-multiple-orders.png",
+      "artifact_url": "http://192.168.65.254:9041/artifacts/03-multiple-orders.png",
+      "local_path": "test-results/screenshots/03-multiple-orders.png",
+      "size_bytes": 41176,
+      "png_signature": "89504e470d0a1a0a"
+    },
+    {
+      "name": "04-cleared.png",
+      "artifact_url": "http://192.168.65.254:9041/artifacts/04-cleared.png",
+      "local_path": "test-results/screenshots/04-cleared.png",
+      "size_bytes": 35937,
+      "png_signature": "89504e470d0a1a0a"
+    }
+  ]
+}
